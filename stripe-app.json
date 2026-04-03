@@ -1,0 +1,29 @@
+{
+  "allowed_redirect_uris": [
+    "https://rekko.io/api/stripe/callback",
+    "https://0e16c442f821.ngrok-free.app/api/stripe/callback"
+  ],
+  "connect_permissions": null,
+  "distribution_type": "public",
+  "icon": "./rekko_icon_32.png",
+  "id": "com.rekko.stripe.app",
+  "name": "Rekko",
+  "permissions": [
+    {
+      "permission": "invoice_read",
+      "purpose": "Read invoice data to identify failed payments and amounts"
+    },
+    {
+      "permission": "customer_read",
+      "purpose": "Access customer email and phone for recovery notifications"
+    },
+    {
+      "permission": "connected_account_read",
+      "purpose": "Read connected account data to identify the account that the app is installed on"
+    }
+  ],
+  "sandbox_install_compatible": true,
+  "stripe_api_access_type": "oauth",
+  "ui_extension": {},
+  "version": "0.0.4"
+}
